@@ -12,7 +12,7 @@ Q(next) = D
 ### T Flip-Flop
 Q(next) = T ⊕ Q   (Q(next) = Q if T = 0, Q(next) = Q' if T = 1)
 ## Files to be Created
-<img width="625" height="50" alt="image" src="https://github.com/user-attachments/assets/65034a51-5642-46ac-940a-f7ee975cea9c" />
+
 
 ## Design / RTL Program
 
@@ -78,7 +78,8 @@ Q(next) = T ⊕ Q   (T Flip-Flop)
 The design was compiled and simulated using Synopsys VCS, and the functionality was verified using DVE waveform analysis, matching the expected truth table.
 
 ## Output
-<img width="1882" height="1047" alt="exp6" src="https://github.com/user-attachments/assets/4b15630c-a27c-4675-ad1d-0535265fdc0e" />
+<img width="1886" height="1037" alt="exp5" src="https://github.com/user-attachments/assets/08879333-9f25-48aa-b2a4-3551bccd1fe6" />
+
 
 
 
